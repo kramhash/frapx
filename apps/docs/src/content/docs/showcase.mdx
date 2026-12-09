@@ -69,5 +69,23 @@ by frame at 1920×1080, 60 fps, with the song.
 - **Source:** [`examples/vite-liminal-vein`](https://github.com/kramhash/frapx/tree/main/examples/vite-liminal-vein)
   — the page plays live with the song (WebGL2 with `EXT_color_buffer_float`),
   and its README has the render steps.
+- **Short:** [the vertical cut with its song](https://youtube.com/shorts/hRQf1SeQ8hw)
+  on YouTube.
 
 The clip above is a muted 720p cut of that render.
+
+## Loops on YouTube Shorts
+
+More vertical loops in the same way: each is set to its own song, sequenced with
+[vixeq](https://github.com/kramhash/vixeq), drawn as a pure function of time and
+rendered frame by frame with [`@frapx/tool-render`](/frapx/packages/tool-render/).
+
+- **[SPINE](https://youtube.com/shorts/TaAYNMDJ7qQ)**: hexagonal layers stacked
+  on a dark spine that turn a new way in each bar of the drop. Each layer is a
+  2D hexagon from [`@frapx/glsl-sdf`](/frapx/packages/glsl-sdf/) extruded into
+  3D and marched with [`@frapx/glsl-raymarch`](/frapx/packages/glsl-raymarch/).
+- **[INFOLD](https://youtube.com/shorts/D9b3fUCtsfY)**: an endless dive into a
+  fractal land that folds into itself. The land is a hand-written KIFS fractal in
+  an [`@frapx/fx-passes`](/frapx/packages/fx-passes/) pass with a camera from
+  [`@frapx/glsl-raymarch`](/frapx/packages/glsl-raymarch/); the break's tears
+  are a glitch pass written with `@frapx/fx-passes`.
